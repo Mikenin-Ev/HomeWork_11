@@ -63,6 +63,7 @@ public class Main {
             System.out.println("В рамках физики Ньютона и Эйнштейна расстояние не может быть отрицательным:)");
         }
         System.out.println(" ");
+
     }
     public static void main(String[] args) {
         System.out.println("Задача № 1.");
