@@ -57,13 +57,12 @@ public class Main {
         } else if (deliveryDistance > 20 && deliveryDistance <= 60) {
             System.out.println("Доставка в пределах от 20 км. до 60 км. займёт " + days + " день");
         } else if (deliveryDistance > 60 && deliveryDistance <= 100){
-            days = days + 1;
+            days += 1;
             System.out.println("Доставка в пределах от 60 км. до 100 км. займёт " + days + " дней");
         } else if (deliveryDistance < 0) {
             System.out.println("В рамках физики Ньютона и Эйнштейна расстояние не может быть отрицательным:)");
         }
         System.out.println(" ");
-
     }
     public static void main(String[] args) {
         System.out.println("Задача № 1.");
