@@ -4,23 +4,23 @@ import java.util.Scanner;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    public static void definitionLeapYear() {
-        Scanner sc = new Scanner(System.in);
+    public static void definitionLeapYear() { //объявляем метод "поис високосного года"
+        Scanner sc = new Scanner(System.in); //ручной ввод, интересующего нас года
         System.out.println("Ведите год для проверки: ");
         int year = sc.nextInt();
         int originalYear = 1584;
-        if (year >= originalYear && (year % 400 ==0 || (year % 4 == 0 && year % 100 != 0))){
-            System.out.println(year + " год является високосным");
+        if (year >= originalYear && (year % 400 ==0 || (year % 4 == 0 && year % 100 != 0))){ // ввод ограничний, хотя не пойму, зачем ограничивать 100, т.к. 100 делится на 4 без остатка
+            System.out.println(year + " год является високосным"); //Вывод сообщения
         } else System.out.println(year + " год не является високостным");
     }
-    public static void choosUpdate() {
+    public static void choosUpdate() { //метод "выбора апдейта"
         Scanner sc = new Scanner(System.in);
         System.out.println("Выберите 0 - если Android или 1 - если iOS...");
-        int clientOS = sc.nextInt();
+        int clientOS = sc.nextInt();//выбор операционки, ручным вводом
         System.out.println("Введите год выпуска вашего телефона: ");
-        int clientDeviceYear = sc.nextInt();
+        int clientDeviceYear = sc.nextInt();//ручной ввод года выпуска телефона
         int currentYear = LocalDate.now().getYear();
-        if (clientDeviceYear == currentYear){
+        if (clientDeviceYear == currentYear){//сравнение года выпуска телефона с нужным рам, нынешним
             switch (clientOS) {
                 case 0:
                     System.out.println("Установите версию приложения для Android по ссылке");
@@ -45,7 +45,7 @@ public class Main {
         } else System.out.println("Будующее прийдёт, но потом:)");
         System.out.println(" ");
     }
-    public static void calculationOfDelivery() {
+    public static void calculationOfDelivery() { // метод "опраделения времени доставки"
         Scanner sc = new Scanner(System.in);
         System.out.println("Введите расстояние доставки: ");
         int deliveryDistance = sc.nextInt();
@@ -66,11 +66,11 @@ public class Main {
     }
     public static void main(String[] args) {
         System.out.println("Задача № 1.");
-        definitionLeapYear();
+        definitionLeapYear(); // Вывод в консоль високосного/невисокосного года припомощи метода
         System.out.println(" ");
         System.out.println("Задача № 2.");
-        choosUpdate();
+        choosUpdate(); // Вывод в консоль сообщения об обнавлении
         System.out.println("Задача № 3.");
-        calculationOfDelivery();
+        calculationOfDelivery(); // Вывод в консоль результата работы метода
     }
 }
